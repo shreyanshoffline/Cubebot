@@ -14,7 +14,7 @@ A Custom Desktop pet in the shape of a cube that moves around, can be petted, an
 | [1.3-inch, 128×64 I²C OLED, SH1106](https://www.aliexpress.com/item/1005006099414855.html) | 1 | ~$3.61 | ~$3.61 |
 | [TTP223 capacitive touch module](https://www.aliexpress.com/item/1005009931909538.html) | 1 | ~$2.54 | ~$2.54 |
 | [VL53L0X distance sensor module](https://www.aliexpress.com/item/1005012456139246.html) | 1 | ~$1.09 | ~$1.09 |
-| TCRT5000 downward-facing edge sensor modules | 2 | ~$0.65 | ~$1.30 |
+| TCRT5000 downward-facing edge sensor modules | 4 | ~$0.65 | ~$2.60 |
 | [Protected 3.7 V, 500 mAh LiPo battery](https://www.adafruit.com/product/1578) | 1 | $7.95 | $7.95 |
 | [Small passive piezo buzzer](https://www.adafruit.com/product/1740) | 1 | $0.95 | $0.95 |
 | N20-compatible wheels and motor brackets | 1 set | ~$6.00 | ~$6.00 |
@@ -22,7 +22,7 @@ A Custom Desktop pet in the shape of a cube that moves around, can be petted, an
 | Power switch, wires, connectors, headers, and capacitors | 1 set | ~$5.00 | ~$5.00 |
 | Simple enclosure (3D-printed) | 1 | $0–$5.00 | $0–$5.00 |
 | Custom PCB fabrication | 1 | ~$5–$15 | ~$5–$15 |
-| Estimated Total | 1 | N/A | $54.06 |
+| Estimated Total | 1 | N/A | $55.36 |
 
 Total including estimated shipping and taxes: $85 (Upper most limit)
 
