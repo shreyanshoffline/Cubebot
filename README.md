@@ -16,7 +16,6 @@ A Custom Desktop pet in the shape of a cube that moves around, can be petted, an
 | [VL53L0X distance sensor module](https://www.aliexpress.com/item/1005012456139246.html) | 1 | ~$1.09 | ~$1.09 |
 | TCRT5000 downward-facing edge sensor modules | 4 | ~$0.65 | ~$2.60 |
 | [Protected 3.7 V, 500 mAh LiPo battery](https://www.adafruit.com/product/1578) | 1 | $7.95 | $7.95 |
-| [Small passive piezo buzzer](https://www.adafruit.com/product/1740) | 1 | $0.95 | $0.95 |
 | N20-compatible wheels and motor brackets | 1 set | ~$6.00 | ~$6.00 |
 | Small caster wheel | 1 | ~$1.50 | ~$1.50 |
 | Power switch, wires, connectors, headers, and capacitors | 1 set | ~$5.00 | ~$5.00 |
