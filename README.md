@@ -16,10 +16,10 @@ A Custom Desktop pet in the shape of a cube that moves around, can be petted, an
 | N20-compatible wheels and motor brackets | 1 set | ~$6.00 | ~$6.00 |
 | Small caster wheel | 1 | ~$1.50 | ~$1.50 |
 | Power switch, wires, connectors, headers, and capacitors | 1 set | ~$5.00 | ~$5.00 |
-| Simple enclosure (3D-printed) | 1 | $0–$5.00 | $0–$5.00 |
-| Custom PCB fabrication | 1 | ~$5–$15 | ~$5–$15 |
-| Estimated Total | 1 | N/A | $55.36 |
+| Simple enclosure (3D-printed) | 1 | $0(School) | $0(School) |
+| Custom PCB fabrication | 1 | ~$5–$10 | ~$5–$10 |
+| Estimated Total | 1 | N/A | $55.00 |
 
-Total including estimated shipping and taxes: $85 (Upper most limit)
+Total including estimated shipping and taxes: $75 (Upper most limit)
 
 The battery is charged through the XIAO’s USB-C port when connected to its battery input. Check the exact XIAO board revision and battery wiring before ordering or powering it. Also check the motor’s stall current against the DRV8833 module rating, and confirm the sensor modules’ output voltage is safe for the XIAO’s 3.3 V GPIO.
