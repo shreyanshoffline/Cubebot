@@ -1,10 +1,7 @@
 # Cubebot
 A Custom Desktop pet in the shape of a cube that moves around, can be petted, and makes noizes through its buzzers as well as emotions on its oled face. Cube bot can detect obstacles and desk edges.
 
-
-## BOM
-
-## Bill of Materials
+## Bill of Materials (BOM)
 
 | Component | Qty | Unit price (USD) | Line total (USD) |
 |---|---:|---:|---:|
